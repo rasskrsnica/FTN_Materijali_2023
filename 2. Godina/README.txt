@@ -1,0 +1,1 @@
+Diskretna i lprs su preveliki fajlovi, kontakt za info
